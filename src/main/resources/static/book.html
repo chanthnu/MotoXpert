@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTOXPERT | Car Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Modak&family=New+Rocker&family=Oi&family=Rubik+Wet+Paint&family=Ultra&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="booking-container">
+
+        <h1>MOTOXPERT</h1>
+        <p class="subtitle">Booking Form</p>
+
+      
+<form id="bookingForm" method="POST">
+
+	<input type="hidden" id="serviceType" name="servicetype">
+
+	<input type="hidden" id="serviceTypeName" name="servicetypename">
+
+    <h2 id="carName"></h2>
+
+    <label for="name">Booker's Name</label>
+    <input type="text" id="name" name="name"
+           placeholder="Enter your full name" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone"
+           placeholder="Enter your phone number"
+           pattern="[0-9]{10}" maxlength="10" required>
+
+    <label for="date">Booking Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <!-- Time fields -->
+    <div class="time-group" id="timeGroup">
+
+        <div>
+            <label for="from">From Time</label>
+            <input type="time" id="from" name="fromtime" required>
+        </div>
+
+        <div>
+            <label for="to">To Time</label>
+            <input type="time" id="to" name="totime" required>
+        </div>
+
+    </div>
+
+    <!-- Event Place -->
+    <div id="placeGroup">
+        <label for="place">Event Place</label>
+        <input type="text" id="place" name="place"
+               placeholder="Enter event location" required>
+    </div>
+
+    <button type="submit">CONFIRM BOOKING</button>
+
+</form>
+
+
+        <a href="index.html" class="back">← Back to Home</a>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

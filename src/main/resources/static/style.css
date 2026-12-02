@@ -1,0 +1,737 @@
+/* =========================================
+GLOBAL STYLES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+:root {
+--primary: #e50914;
+--primary-dark: #a50008;
+--background: #080808;
+--card-bg: #151515;
+--secondary-bg: #202020;
+--text: #ffffff;
+--muted: #b5b5b5;
+--border: #303030;
+--gold: #ffd000;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: linear-gradient(135deg, #080808, #250606);
+color: var(--text);
+font-family: 'Poppins', sans-serif;
+min-height: 100vh;
+line-height: 1.6;
+}
+
+[hidden] {
+display: none !important;
+}
+
+/* =========================================
+HEADER / NAVBAR
+========================================= */
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 8%;
+background: rgba(10, 10, 10, 0.96);
+border-bottom: 1px solid var(--border);
+position: relative;
+z-index: 10;
+}
+
+header h1 {
+font-family: 'New Rocker', cursive;
+color: var(--primary);
+letter-spacing: 3px;
+font-size: 30px;
+}
+
+nav {
+display: flex;
+align-items: center;
+gap: 25px;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-size: 14px;
+font-weight: 500;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: var(--primary);
+}
+
+/* =========================================
+MAIN HEADING
+========================================= */
+
+.heading {
+text-align: center;
+padding: 65px 15px 35px;
+}
+
+.heading h2 {
+font-family: 'New Rocker', cursive;
+color: var(--primary);
+font-size: 34px;
+letter-spacing: 2px;
+margin-bottom: 12px;
+}
+
+.heading p {
+color: var(--muted);
+font-size: 15px;
+}
+
+/* =========================================
+CAR CARDS
+========================================= */
+
+.car-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 28px;
+padding: 30px 8% 70px;
+}
+
+.car-card {
+background: var(--card-bg);
+border: 1px solid var(--border);
+border-radius: 14px;
+overflow: hidden;
+transition: 0.3s ease;
+}
+
+.car-card:hover {
+transform: translateY(-7px);
+border-color: var(--primary);
+box-shadow: 0 12px 30px rgba(229, 9, 20, 0.18);
+}
+
+.car-card img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+display: block;
+transition: 0.4s;
+}
+
+.car-card:hover img {
+transform: scale(1.04);
+}
+
+.car-info {
+padding: 22px;
+}
+
+.car-info h3 {
+font-family: 'New Rocker', cursive;
+font-size: 23px;
+margin-bottom: 12px;
+color: white;
+}
+
+.car-info p {
+color: var(--muted);
+line-height: 1.7;
+font-size: 14px;
+}
+
+.details {
+display: flex;
+justify-content: space-between;
+gap: 10px;
+margin: 20px 0;
+color: #cccccc;
+font-size: 13px;
+}
+
+.price {
+color: var(--gold);
+font-size: 21px;
+font-weight: 700;
+}
+
+/* =========================================
+COMMON BUTTONS
+========================================= */
+
+.btn,
+button {
+display: block;
+width: 100%;
+text-align: center;
+background: var(--primary);
+color: white;
+text-decoration: none;
+padding: 12px 16px;
+border: none;
+border-radius: 7px;
+margin-top: 18px;
+font-family: inherit;
+font-size: 15px;
+font-weight: 600;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+.btn:hover,
+button:hover {
+background: var(--primary-dark);
+transform: translateY(-2px);
+}
+
+/* =========================================
+BOOKING PAGE
+========================================= */
+
+.booking-container {
+width: 90%;
+max-width: 500px;
+margin: 60px auto;
+background: var(--card-bg);
+padding: 32px;
+border-radius: 14px;
+border: 1px solid var(--border);
+box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+.booking-container h1 {
+font-family: 'New Rocker', cursive;
+text-align: center;
+color: var(--primary);
+margin-bottom: 10px;
+letter-spacing: 2px;
+}
+
+.subtitle {
+text-align: center;
+color: var(--muted);
+margin-bottom: 25px;
+font-size: 14px;
+}
+
+label {
+display: block;
+margin: 16px 0 7px;
+font-weight: 500;
+color: #eeeeee;
+}
+
+input,
+select,
+textarea {
+width: 100%;
+padding: 13px;
+border: 1px solid var(--border);
+border-radius: 7px;
+background: #101010;
+color: white;
+outline: none;
+font-family: inherit;
+font-size: 14px;
+transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+border-color: var(--primary);
+box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.15);
+}
+
+input::placeholder,
+textarea::placeholder {
+color: #777;
+}
+
+input[type="date"],
+input[type="time"] {
+color-scheme: dark;
+}
+
+.time-group {
+display: flex;
+gap: 15px;
+}
+
+.time-group div {
+flex: 1;
+min-width: 0;
+}
+
+.back {
+display: block;
+text-align: center;
+margin-top: 20px;
+color: var(--primary);
+text-decoration: none;
+transition: 0.3s;
+}
+
+.back:hover {
+color: white;
+}
+
+/* =========================================
+LOGIN PAGE
+========================================= */
+
+.login-box {
+width: 90%;
+max-width: 380px;
+margin: 100px auto;
+padding: 35px;
+background: var(--card-bg);
+border-radius: 14px;
+border: 1px solid var(--border);
+box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+.login-box h2 {
+font-family: 'New Rocker', cursive;
+text-align: center;
+color: var(--primary);
+letter-spacing: 2px;
+margin-bottom: 25px;
+}
+
+.login-box input {
+margin-bottom: 18px;
+}
+
+.login-box button {
+margin-top: 5px;
+}
+
+.error {
+color: #ff5555;
+text-align: center;
+margin-bottom: 15px;
+}
+
+.logout {
+color: #00cc88;
+text-align: center;
+margin-bottom: 15px;
+}
+
+/* =========================================
+FOOTER
+========================================= */
+
+footer {
+text-align: center;
+padding: 28px 15px;
+background: #080808;
+border-top: 1px solid var(--border);
+color: #999;
+margin-top: 40px;
+}
+
+footer p {
+margin-top: 5px;
+font-size: 13px;
+}
+
+/* =========================================
+SERVICE CATEGORY BUTTONS
+========================================= */
+
+.service-font {
+margin: 15px 5px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+.service-font a {
+display: inline-block;
+padding: 13px 25px;
+text-decoration: none;
+color: white;
+font-size: 14px;
+font-weight: 600;
+border-radius: 8px;
+background: #a50008;
+border: 1px solid #e50914;
+transition: 0.3s ease;
+}
+
+.service-font a:hover {
+background: var(--primary);
+transform: translateY(-4px);
+box-shadow: 0 6px 18px rgba(229, 9, 20, 0.3);
+}
+
+.autoshow,
+.washing,
+.modification,
+.painting {
+background: #a50008;
+}
+
+/* =========================================
+ADMIN BOOKING NAVIGATION
+========================================= */
+
+.booking-nav {
+display: flex;
+align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+background: #151515;
+padding: 12px;
+border: 1px solid var(--border);
+border-radius: 10px;
+margin: 20px 0;
+}
+
+.booking-nav button {
+width: auto;
+padding: 11px 22px;
+margin: 0;
+background: transparent;
+color: white;
+font-size: 14px;
+border-radius: 7px;
+}
+
+.booking-nav button:hover,
+.booking-nav button.active {
+background: var(--primary);
+color: white;
+}
+
+/* =========================================
+BOOKING TABLE
+========================================= */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    background: var(--card-bg);
+}
+
+thead {
+    background: #a50008;
+    color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    color: #eeeeee;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #292020;
+}
+
+th {
+    text-transform: capitalize;
+    font-weight: 600;
+}
+/* =========================================
+CAROUSEL
+========================================= */
+
+#carouselExampleSlidesOnly {
+width: 100%;
+height: 500px;
+margin-bottom: 0;
+position: relative;
+overflow: hidden;
+}
+
+.carousel-inner,
+.carousel-item {
+width: 100%;
+height: 100%;
+}
+
+.carousel-item {
+position: relative;
+text-align: center;
+}
+
+.carousel-item img {
+width: 100%;
+height: 100%;
+object-fit: contain;
+padding: 20px;
+}
+
+.car-name,
+.car-description {
+opacity: 0;
+}
+
+.carousel-item.active .car-name {
+animation: slideFromTop 0.7s ease forwards;
+}
+
+.carousel-item.active .car-description {
+animation: slideFromDown 0.7s ease forwards;
+}
+
+@keyframes slideFromTop {
+from {
+opacity: 0;
+transform: translateY(-40px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes slideFromDown {
+from {
+opacity: 0;
+transform: translateY(40px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.car-name {
+position: absolute;
+top: 35px;
+right: 8%;
+color: white;
+font-family: 'New Rocker', cursive;
+font-size: 42px;
+text-shadow: 2px 2px 8px black;
+}
+
+.car-description {
+position:absolute;
+top:360px;
+bottom: 40px;
+left: 0;
+color: white;
+font-size: 25px;
+font-weight: 300;
+text-align: center;
+text-shadow: 2px 2px 8px black;
+width: 100%;
+white-space: normal;
+}
+
+/* =========================================
+ABOUT US
+========================================= */
+
+.aboutus {
+width: 100%;
+padding: 65px 10%;
+color: white;
+text-align: center;
+}
+
+.aboutus h2 {
+font-family: 'New Rocker', cursive;
+font-size: 35px;
+color: var(--primary);
+margin-bottom: 25px;
+letter-spacing: 3px;
+}
+
+.aboutus p {
+max-width: 900px;
+margin: auto;
+font-size: 16px;
+line-height: 1.9;
+color: #cccccc;
+text-align: justify;
+}
+
+/* =========================================
+RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+
+header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px 5%;
+}
+
+nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    margin: 0;
+    font-size: 13px;
+}
+
+.car-container {
+    padding: 25px 5% 50px;
+}
+
+#carouselExampleSlidesOnly {
+    height: 380px;
+}
+
+.car-name {
+    font-size: 30px;
+}
+
+.car-description {
+    font-size: 19px;
+    bottom: 25px;
+}
+
+.aboutus {
+    padding: 45px 6%;
+}
+
+}
+
+@media (max-width: 600px) {
+
+
+header h1 {
+    font-size: 25px;
+}
+
+.heading {
+    padding: 40px 15px 20px;
+}
+
+.heading h2 {
+    font-size: 26px;
+}
+
+.booking-container {
+    margin: 25px auto;
+    padding: 22px;
+}
+
+.login-box {
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.time-group {
+    flex-direction: column;
+    gap: 0;
+}
+
+.service-font {
+    margin: 35px 10px;
+    gap: 10px;
+}
+
+.service-font a {
+    padding: 11px 16px;
+    font-size: 12px;
+}
+
+.booking-nav {
+    gap: 8px;
+}
+
+.booking-nav button {
+    flex: 1 1 40%;
+    padding: 10px;
+    font-size: 12px;
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+th,
+td {
+    padding: 12px;
+    font-size: 12px;
+}
+
+#carouselExampleSlidesOnly {
+    height: 280px;
+}
+
+.car-name {
+    top: 20px;
+    font-size: 24px;
+}
+
+.car-description {
+    font-size: 15px;
+    bottom: 15px;
+}
+
+.aboutus h2 {
+    font-size: 26px;
+}
+
+.aboutus p {
+    font-size: 14px;
+}
+
+}
+
+@media (min-width: 1024px) {
+   .car-description {
+top:470px;
+   }
+
+   .booking-nav button {
+   width: auto;
+   padding: 11px 22px;
+   margin: 0;
+   margin-right:150px;
+   background: transparent;
+   color: white;
+   font-size: 14px;
+   border-radius: 7px;
+   }
+
+
+}
