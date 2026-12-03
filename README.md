@@ -38,13 +38,19 @@ MotoXpert is a web-based car service booking application that helps customers ex
 Add your actual project screenshots in a folder named `screenshots`.
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page](screenshot/home.png)
+
+### homedownservice Page
+![Booking Page](screenshots/home2.png)
 
 ### Login Page
 ![Login Page](screenshots/login.png)
 
+### service select Page
+![Booking Page](screenshots/serviceselect.png)
+
 ### Booking Page
-![Booking Page](screenshots/booking.png)
+![Booking Page](screenshots/book.png)
 
 ### Admin Page
 ![Admin Page](screenshots/admin.png)
