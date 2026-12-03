@@ -41,19 +41,19 @@ Add your actual project screenshots in a folder named `screenshots`.
 ![Home Page](screenshot/home.png)
 
 ### homedownservice Page
-![Booking Page](screenshots/home2.png)
+![Booking Page](screenshot/home2.png)
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](screenshot/login.png)
 
 ### service select Page
-![Booking Page](screenshots/serviceselect.png)
+![Booking Page](screenshot/serviceselect.png)
 
 ### Booking Page
-![Booking Page](screenshots/book.png)
+![Booking Page](screenshot/book.png)
 
 ### Admin Page
-![Admin Page](screenshots/admin.png)
+![Admin Page](screenshot/admin.png)
 
 ## ⚙️ Installation and Setup
 
