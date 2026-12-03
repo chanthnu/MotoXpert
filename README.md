@@ -47,7 +47,7 @@ Add your actual project screenshots in a folder named `screenshots`.
 ![Login Page](screenshot/login.png)
 
 ### service select Page
-![Booking Page](screenshot/serviceselect.png)
+![Booking Page](screenshot/selectservice.png)
 
 ### Booking Page
 ![Booking Page](screenshot/book.png)
